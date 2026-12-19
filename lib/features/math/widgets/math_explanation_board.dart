@@ -373,7 +373,7 @@ class _BreakTenDiagram extends StatelessWidget {
                 style:
                     const TextStyle(fontSize: 15, fontWeight: FontWeight.w700),
               ),
-              _SmallTag('10', AppTheme.skyBlue),
+              const _SmallTag('10', AppTheme.skyBlue),
               const Text('  和  ',
                   style: TextStyle(fontSize: 15, fontWeight: FontWeight.w700)),
               _SmallTag('${data.onesDigit}', AppTheme.lavender),
